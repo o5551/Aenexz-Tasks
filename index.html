@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Recipe Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f8f8f8;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .food-item img {
+            width: 250px;
+            height: 200px;
+            border-radius: 15px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .food-item img:hover {
+            transform: scale(1.1);
+        }
+
+        .food-item p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🍽️ Delicious Food Recipes</h1>
+
+<div class="food-container">
+
+    <div class="food-item">
+        <a href="pasta.html" target="_blank">
+            <img src="images/pasta.webp" alt="Pasta">
+        </a>
+        <p>Pasta</p>
+    </div>
+
+    <div class="food-item">
+        <a href="pizza.html" target="_blank">
+            <img src="images/pizza.webp" alt="Pizza">
+        </a>
+        <p>Pizza</p>
+    </div>
+
+    <div class="food-item">
+        <a href="burger.html" target="_blank">
+            <img src="images/burger.jpg" alt="Burger">
+        </a>
+        <p>Burger</p>
+    </div>
+
+</div>
+
+</body>
+</html>
